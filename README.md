@@ -4,12 +4,12 @@ I build web interfaces and desktop applications. I enjoy working on the details 
 
 ## Selected projects
 
-### [PharmaHome](https://github.com/nnosleeep1/PharmaHome)
+### [PharmaHome](https://github.com/vietnhantran/PharmaHome)
 A Java desktop application for pharmacy operations. It brings invoices, returns and cash reconciliation into one workflow.
 
 **Java · Swing · SQL**
 
-### [Mekong Realism](https://github.com/nnosleeep1/Mekong-Realism)
+### [Mekong Realism](https://github.com/vietnhantran/Mekong-Realism)
 A travel homepage for exploring the Mekong region. Reusable experience cards give each trip a consistent layout and make it easy to add new destinations.
 
 **React · JavaScript · Vite**
@@ -18,4 +18,4 @@ A travel homepage for exploring the Mekong region. Reusable experience cards giv
 
 <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,vite,java,git&perline=4" alt="React, TypeScript, JavaScript, HTML, CSS, Vite, Java and Git" width="216" />
 
-[Explore my repositories](https://github.com/nnosleeep1?tab=repositories)
+[Explore my repositories](https://github.com/vietnhantran?tab=repositories)
