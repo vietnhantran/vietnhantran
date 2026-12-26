@@ -1,21 +1,27 @@
-# Hi, I’m Trần Việt Nhân
+![Trần Việt Nhân — Software Developer](./profile.svg)
 
-I build web interfaces and desktop applications. I enjoy working on the details that make software easier to use, from how people browse a trip to how a pharmacy tracks a return.
+I build web interfaces with **React and TypeScript** and desktop applications with **Java**. I like keeping interface code small by separating how a screen looks from how it loads and stores data.
 
 ## Selected projects
 
-### [PharmaHome](https://github.com/vietnhantran/PharmaHome)
-A Java desktop application for pharmacy operations. It brings invoices, returns and cash reconciliation into one workflow.
+### [PharmaHome](https://github.com/vietnhantran/PharmaHome) · Pharmacy management
 
-**Java · Swing · SQL**
+A desktop application for pharmacy staff to manage invoices, process returns and reconcile cash. The Java Swing interface uses a separate data access layer for sales, inventory and returns.
 
-### [Mekong Realism](https://github.com/vietnhantran/Mekong-Realism)
-A travel homepage for exploring the Mekong region. Reusable experience cards give each trip a consistent layout and make it easy to add new destinations.
+[Explore the data access layer](https://github.com/vietnhantran/PharmaHome/tree/main/src/dao) · [See how invoices are stored](https://github.com/vietnhantran/PharmaHome/blob/main/src/dao/HoaDon_DAO.java)
 
-**React · JavaScript · Vite**
+### [Mekong Realism](https://github.com/vietnhantran/Mekong-Realism) · Travel discovery
 
-## What I work with
+A React homepage featuring nine experiences around Cần Thơ, from the Cái Răng floating market to a local cocoa farm. One reusable card renders each listing, so adding a destination only requires a new entry in the experience list.
 
-<img src="https://skillicons.dev/icons?i=react,ts,js,html,css,vite,java,git&perline=4" alt="React, TypeScript, JavaScript, HTML, CSS, Vite, Java and Git" width="216" />
+[View the homepage code](https://github.com/vietnhantran/Mekong-Realism/blob/main/src/pages/HomePage.jsx) · [Inspect the card component](https://github.com/vietnhantran/Mekong-Realism/blob/main/src/components/ExperienceCard.jsx)
 
-[Explore my repositories](https://github.com/vietnhantran?tab=repositories)
+## Tools and technologies
+
+| Area | Technologies |
+| --- | --- |
+| Web | TypeScript, JavaScript, React, Astro, HTML, CSS |
+| Desktop and data | Java, Swing, JDBC, SQL |
+| Development | Git, Vite, Playwright |
+
+[Browse all repositories →](https://github.com/vietnhantran?tab=repositories)

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="246" viewBox="0 0 1200 246" role="img" aria-labelledby="title">
+<title id="title">Trần Việt Nhân — Software Developer</title>
+<rect width="1200" height="246" rx="20" fill="#0b202b"/>
+<circle cx="991" cy="102" r="56" fill="#ffb887"/>
+<g fill="none" stroke="#5de1cb" stroke-width="2">
+<path opacity="1.00" d="M 590 260 C 735 -45 886 231 1040 135 S 1190 22 1240 30"/>
+<path opacity="0.97" d="M 594 260 C 735 -41 886 241 1040 141 S 1190 29 1240 37"/>
+<path opacity="0.94" d="M 598 260 C 735 -37 886 251 1040 147 S 1190 36 1240 44"/>
+<path opacity="0.90" d="M 602 260 C 735 -33 886 261 1040 153 S 1190 43 1240 51"/>
+<path opacity="0.87" d="M 606 260 C 735 -29 886 271 1040 159 S 1190 50 1240 58"/>
+<path opacity="0.84" d="M 610 260 C 735 -25 886 281 1040 165 S 1190 57 1240 65"/>
+<path opacity="0.81" d="M 614 260 C 735 -21 886 291 1040 171 S 1190 64 1240 72"/>
+<path opacity="0.78" d="M 618 260 C 735 -17 886 301 1040 177 S 1190 71 1240 79"/>
+<path opacity="0.74" d="M 622 260 C 735 -13 886 311 1040 183 S 1190 78 1240 86"/>
+<path opacity="0.71" d="M 626 260 C 735 -9 886 321 1040 189 S 1190 85 1240 93"/>
+<path opacity="0.68" d="M 630 260 C 735 -5 886 331 1040 195 S 1190 92 1240 100"/>
+<path opacity="0.65" d="M 634 260 C 735 -1 886 341 1040 201 S 1190 99 1240 107"/>
+<path opacity="0.62" d="M 638 260 C 735 3 886 351 1040 207 S 1190 106 1240 114"/>
+<path opacity="0.58" d="M 642 260 C 735 7 886 361 1040 213 S 1190 113 1240 121"/>
+<path opacity="0.55" d="M 646 260 C 735 11 886 371 1040 219 S 1190 120 1240 128"/>
+<path opacity="0.52" d="M 650 260 C 735 15 886 381 1040 225 S 1190 127 1240 135"/>
+<path opacity="0.49" d="M 654 260 C 735 19 886 391 1040 231 S 1190 134 1240 142"/>
+<path opacity="0.46" d="M 658 260 C 735 23 886 401 1040 237 S 1190 141 1240 149"/>
+<path opacity="0.42" d="M 662 260 C 735 27 886 411 1040 243 S 1190 148 1240 156"/>
+<path opacity="0.39" d="M 666 260 C 735 31 886 421 1040 249 S 1190 155 1240 163"/>
+<path opacity="0.36" d="M 670 260 C 735 35 886 431 1040 255 S 1190 162 1240 170"/>
+<path opacity="0.33" d="M 674 260 C 735 39 886 441 1040 261 S 1190 169 1240 177"/>
+<path opacity="0.30" d="M 678 260 C 735 43 886 451 1040 267 S 1190 176 1240 184"/>
+<path opacity="0.26" d="M 682 260 C 735 47 886 461 1040 273 S 1190 183 1240 191"/>
+<path opacity="0.23" d="M 686 260 C 735 51 886 471 1040 279 S 1190 190 1240 198"/>
+</g>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="60" y="122" font-size="76" font-weight="700" letter-spacing="-3" fill="#f3f8fa">Trần Việt Nhân</text>
+<text x="65" y="181" font-size="26" letter-spacing="5" fill="#88e5d4">SOFTWARE DEVELOPER</text>
+</g>
+</svg>
